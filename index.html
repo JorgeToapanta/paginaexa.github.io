@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Proyecto Docker</title>
+    <style>
+        body { font-family: Arial; }
+        .tabs { display: flex; cursor: pointer; margin-bottom: 20px; }
+        .tab { padding: 10px 20px; background: #ddd; margin-right: 5px; }
+        .tab.active { background: #4CAF50; color: white; }
+        .content { display: none; }
+        .content.active { display: block; }
+        img { width: 300px; border-radius: 10px; }
+    </style>
+</head>
+<body>
+
+<h1>Proyecto Jorge Toapannta</h1>
+
+<div class="tabs">
+    <div class="tab active" onclick="showTab(1)">Conceptos Cloud</div>
+    <div class="tab" onclick="showTab(2)">Herramientas Remotas</div>
+</div>
+
+<div id="tab1" class="content active">
+    <h2>¿Qué es Cloud Computing?</h2>
+    <p>Cloud computing es el uso de herramientas  remotos en internet para almacenar, procesar y administrar datos.</p>
+    <img src="cloud.png">
+
+    <h2>¿Qué es SaaS, PaaS, IaaS?</h2>
+    <p>SaaS: Software desde la nube.<br>PaaS: Plataforma para desarrollar aplicaciones.<br>IaaS: Infraestructura virtualizada.</p>
+    <img src="isp.png">
+
+    <h2>¿Qué es Virtualizacion?</h2>
+    <p>Es la creacion de entornos virtuales de hardware, almacenamiento o de sistemas operarativos.</p>
+    <img src="vir.png">
+
+    <h2>¿Qué es Docker?</h2>
+    <p>Docker es una plataforma de contenedores que nos permite ejecutar aplicacions de forma independiante mediante imagenes y contenedores .</p>
+    <img src="docker.png">
+</div>
+
+<div id="tab2" class="content">
+    <h2>Anydesk</h2>
+    <p>Es una herramienta de acceso remoto para conectarsnos  a distintas computadoras desde cualquier lugar en el que nos encontremos.</p>
+    <img src="anydesk.png">
+
+    <h2>TeamViewer</h2>
+    <p>Es una herramienta que permite el acceso y control remoto, transferencia de archivos y reuniones en línea.</p>
+    <img src="teamv.png">
+</div>
+
+<script>
+function showTab(num) {
+    document.querySelectorAll(".tab").forEach(t => t.classList.remove("active"));
+    document.querySelectorAll(".content").forEach(c => c.classList.remove("active"));
+    document.querySelectorAll(".tab")[num-1].classList.add("active");
+    document.getElementById("tab" + num).classList.add("active");
+}
+</script>
+
+</body>
+</html>
